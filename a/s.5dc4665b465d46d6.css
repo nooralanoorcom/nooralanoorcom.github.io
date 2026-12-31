@@ -1,0 +1,81 @@
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/figtree-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/figtree-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-sans-3-cyrillic-ext-wght-normal.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-sans-3-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-sans-3-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-sans-3-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-serif-4-cyrillic-ext-wght-normal.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-serif-4-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-serif-4-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/source-serif-4-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/lora-cyrillic-ext-wght-normal.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/lora-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/lora-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/lora-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/outfit-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/outfit-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/nunito-sans-cyrillic-ext-wght-normal.woff2) format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/nunito-sans-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/nunito-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/nunito-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Sans Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-sans-ethiopic-ethiopic-wght-normal.woff2) format('woff2');unicode-range:U+030E,U+1200-1399,U+2D80-2DDE,U+AB01-AB2E,U+1E7E0-1E7E6,U+1E7E8-1E7EB,U+1E7ED-1E7EE,U+1E7F0-1E7FE}
+@font-face{font-family:'Noto Sans Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-sans-ethiopic-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Noto Sans Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-sans-ethiopic-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Serif Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-serif-ethiopic-ethiopic-wght-normal.woff2) format('woff2');unicode-range:U+030E,U+1200-1399,U+2D80-2DDE,U+AB01-AB2E,U+1E7E0-1E7E6,U+1E7E8-1E7EB,U+1E7ED-1E7EE,U+1E7F0-1E7FE}
+@font-face{font-family:'Noto Serif Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-serif-ethiopic-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Noto Serif Ethiopic';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/1/noto-serif-ethiopic-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/1/amiri-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/1/amiri-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/1/amiri-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/1/amiri-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/1/amiri-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/1/amiri-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#13171a);--ink:light-dark(#1c2125,#eceae4);--soft:light-dark(#5b6167,#b4b9be);--line:light-dark(#e6e0d0,#2b3237);--link:light-dark(#0b5a78,#8fd3ea);--band:#12303c;--gold:#d2ad5c}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",Amiri,system-ui,sans-serif;overflow-wrap:break-word}
+header,main{padding-inline:max(5vw,16px,calc((100vw - 760px)/2))}
+header{background:var(--band);color:#fff;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;padding-block:14px;border-bottom:3px solid var(--gold)}
+header a{color:inherit;text-decoration:none}
+.brand{font:600 22px/1.3 "Source Serif 4",Georgia,serif}
+.brand [lang=ar]{font:400 24px/1 Amiri,serif;color:var(--gold);margin-inline-start:.35em}
+.back{border:1.5px solid #fff9;border-radius:6px;padding:8px 14px;font-weight:600;font-size:15px;line-height:1.3}
+.back:hover{background:#fff2}
+main{padding-block:clamp(28px,5vw,56px) clamp(32px,5vw,56px)}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.6vw,42px);line-height:1.15}
+.up{color:var(--soft);font-size:14px;margin:.5em 0 0}
+section{border-top:1px solid var(--line);margin-top:1.7em;padding-top:1.3em}
+section:first-of-type{border-top:3px solid var(--gold);margin-top:1.4em}
+h2{font-size:22px;line-height:1.3;margin-bottom:.5em}
+p{margin:0 0 .85em;max-width:68ch}
+section p:last-child{margin-bottom:0}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid #ffd257;outline-offset:3px;border-radius:2px}
+nav{border-top:1px solid var(--line);margin-top:2.4em;padding-top:1.2em;display:flex;flex-wrap:wrap;gap:6px 8px;font:15px/1.3 system-ui,sans-serif}
+nav a{padding:7px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink)}
+nav a:hover{border-color:var(--gold)}
+nav a[aria-current]{background:var(--band);border-color:var(--band);color:#fff}
+html[lang=ar] body{font:20px/1.9 Amiri,"Noto Naskh Arabic",serif}
+html[lang=ar] :is(h1,h2,.brand){font-family:Amiri,serif;font-weight:700;line-height:1.5}
+html[lang=ar] h2{font-size:25px}
+html[lang=ar] :is(.up,.back){font-size:16px}
+html[lang=am] body{font-family:"Noto Sans Ethiopic",sans-serif;line-height:1.8}
+html[lang=am] :is(h1,h2,.brand){font-family:"Noto Serif Ethiopic","Noto Sans Ethiopic",serif;line-height:1.4}
+@media print{header,nav{display:none}body{background:#fff;color:#000;font-size:11pt}main{padding:0}}
+html:is([lang=hi],[lang=ne]){--in:"Anek Devanagari"}html[lang=bn]{--in:"Anek Bangla"}html[lang=ta]{--in:"Anek Tamil"}html[lang=te]{--in:"Anek Telugu"}html[lang=ml]{--in:"Anek Malayalam"}html[lang=th]{--in:"Anuphan"}html[lang=ka]{--in:"Noto Sans Georgian"}html:is([lang=vi],[lang=yo]){--in:"Source Sans 3 Vi"}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=ka],[lang=vi],[lang=yo]) body{font-family:var(--in),"Source Sans 3",Amiri,system-ui,sans-serif;line-height:1.8}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=ka],[lang=vi],[lang=yo]) :is(h1,h2,.brand){font-family:var(--in),"Source Serif 4",Amiri,Georgia,serif}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=ka],[lang=vi],[lang=yo]) h1{line-height:1.35}
+html:is([lang=vi],[lang=yo]) :is(h1,h2,.brand){font-family:"Source Serif 4 Vi","Source Serif 4",Amiri,Georgia,serif}
+html:is([lang=ha],[lang=ak]) :is(h1,h2,.brand){font-family:"Noto Serif","Source Serif 4",Amiri,Georgia,serif}
+html[lang=ha] body{font-family:"Onest","Onest Vi","Source Sans 3",Amiri,system-ui,sans-serif}
+html[lang=bn] body{word-spacing:.07em}
+html[lang=zh] body{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','WenQuanYi Zen Hei',"Source Sans 3",Amiri,system-ui,sans-serif;line-height:1.9}
+html[lang=zh] :is(h1,h2,.brand){font-family:'Songti SC','Noto Serif CJK SC','Noto Serif SC','Source Han Serif SC','PingFang SC','Microsoft YaHei',"Source Serif 4",Amiri,Georgia,serif;line-height:1.45}
+html[lang=ja] body{font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Source Han Sans JP','Meiryo','Yu Gothic',"Source Sans 3",Amiri,system-ui,sans-serif;line-height:1.9}
+html[lang=ja] :is(h1,h2,.brand){font-family:'Hiragino Mincho ProN','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP','Yu Mincho','Hiragino Sans','Meiryo',"Source Serif 4",Amiri,Georgia,serif;line-height:1.45}
+html[lang=ko] body{font-family:'Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Source Han Sans KR','Malgun Gothic',"Source Sans 3",Amiri,system-ui,sans-serif;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+html[lang=ko] :is(h1,h2,.brand){font-family:'Noto Serif KR','Noto Serif CJK KR','Source Han Serif KR','Nanum Myeongjo','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',"Source Serif 4",Amiri,Georgia,serif;line-height:1.45}
+.nw{white-space:nowrap}

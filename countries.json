@@ -1,0 +1,1835 @@
+[
+ {
+  "id": "gb",
+  "lang": "en",
+  "name": "United Kingdom",
+  "scene": "north",
+  "v": "13:28",
+  "arn": "المملكة المتحدة",
+  "mail": true,
+  "view": "oak",
+  "nr": [
+   [
+    "Manchester Central Mosque",
+    "مسجد مانشستر المركزي",
+    "20 Upper Park Road, Manchester M14 5RU",
+    "https://manchestercentralmosque.org/",
+    "+44 161 224 4119",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ie",
+  "lang": "en",
+  "name": "Ireland",
+  "scene": "north",
+  "v": "94:5",
+  "arn": "أيرلندا",
+  "mail": true,
+  "view": "oak",
+  "nr": [
+   [
+    "Islamic Foundation of Ireland · Dublin Mosque",
+    "المؤسسة الإسلامية في أيرلندا · مسجد دبلن",
+    "163 South Circular Road, Dublin 8, D08 F642",
+    "https://islamicfoundation.ie/",
+    "+353 1 453 3242",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "de",
+  "lang": "de",
+  "name": "Deutschland",
+  "scene": "north",
+  "v": "3:190",
+  "arn": "ألمانيا",
+  "mail": true,
+  "view": "oak",
+  "en": "Germany",
+  "nr": [
+   [
+    "Islamische Gemeinde Penzberg",
+    "الجماعة الإسلامية في بينتسبرغ",
+    "Bichler Straße 15, 82377 Penzberg",
+    "https://islam-penzberg.de/",
+    "+49 8856 932332",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "at",
+  "lang": "de",
+  "name": "Österreich",
+  "scene": "alp",
+  "v": "49:13",
+  "arn": "النمسا",
+  "mail": true,
+  "view": "alp",
+  "en": "Austria",
+  "nr": [
+   [
+    "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "الهيئة الدينية الإسلامية في النمسا",
+    "Bernardgasse 5, 1070 Wien",
+    "https://www.derislam.at/",
+    "+43 1 526 31 22",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "ch",
+  "lang": "de",
+  "name": "Schweiz",
+  "scene": "alp",
+  "v": "30:22",
+  "arn": "سويسرا",
+  "mail": true,
+  "view": "alp",
+  "en": "Switzerland",
+  "nr": [
+   [
+    "Vereinigung der Islamischen Organisationen in Zürich (VIOZ)",
+    "اتحاد المنظمات الإسلامية في زيورخ",
+    "Pfingstweidstrasse 28, 8005 Zürich",
+    "https://www.vioz.ch/",
+    "+41 43 205 21 79",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "fr",
+  "lang": "fr",
+  "name": "France",
+  "scene": "med",
+  "v": "3:190",
+  "arn": "فرنسا",
+  "mail": true,
+  "view": "med",
+  "nr": [
+   [
+    "Grande Mosquée de Lyon",
+    "مسجد ليون الكبير",
+    "146 boulevard Pinel, 69008 Lyon",
+    "https://mosquee-lyon.org/",
+    "+33 4 78 76 00 23",
+    "m"
+   ]
+  ]
+ },
+ {
+  "id": "be",
+  "lang": "fr",
+  "name": "Belgique",
+  "scene": "north",
+  "v": "49:13",
+  "arn": "بلجيكا (الفرنسية)",
+  "mail": true,
+  "view": "oak",
+  "en": "Belgium (French)",
+  "nr": [
+   [
+    "Mosquée El Mouahidine",
+    "مسجد الموحدين",
+    "Rue du Tivoli 21-33, 1020 Bruxelles",
+    "https://www.elmouahidine.be/",
+    "+32 489 03 06 36",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "be-nl",
+  "lang": "nl",
+  "name": "België",
+  "scene": "north",
+  "v": "49:13",
+  "arn": "بلجيكا (الهولندية)",
+  "mail": true,
+  "view": "oak",
+  "en": "Belgium (Dutch)",
+  "nr": [
+   [
+    "Mosquée El Mouahidine",
+    "مسجد الموحدين",
+    "Rue du Tivoli 21-33, 1020 Bruxelles",
+    "https://www.elmouahidine.be/",
+    "+32 489 03 06 36",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "nl",
+  "lang": "nl",
+  "name": "Nederland",
+  "scene": "north",
+  "v": "50:16",
+  "arn": "هولندا",
+  "mail": true,
+  "view": "oak",
+  "en": "Netherlands",
+  "nr": [
+   [
+    "SPIOR · Platform Islamitische Organisaties Rijnmond",
+    "اتحاد المنظمات الإسلامية في منطقة راينموند",
+    "Karl Weisbardstraat 181-201, 3015 MG Rotterdam",
+    "https://spior.nl/",
+    "+31 10 466 6989",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "lu",
+  "lang": "fr",
+  "name": "Luxembourg",
+  "scene": "north",
+  "v": "30:22",
+  "arn": "لوكسمبورغ",
+  "mail": true,
+  "view": "oak",
+  "nr": [
+   [
+    "Centre Culturel Islamique du Grand-Duché de Luxembourg",
+    "المركز الثقافي الإسلامي في لوكسمبورغ",
+    "2, route d’Arlon, L-8210 Mamer",
+    "https://islam.lu/",
+    "+352 31 00 60",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "es",
+  "lang": "es",
+  "name": "España",
+  "scene": "med",
+  "v": "2:186",
+  "arn": "إسبانيا",
+  "mail": true,
+  "ed": "es-eu",
+  "view": "med",
+  "en": "Spain",
+  "nr": [
+   [
+    "Mezquita Central de Madrid · UCIDE",
+    "مسجد مدريد المركزي · اتحاد الجاليات الإسلامية في إسبانيا",
+    "Calle Anastasio Herrero 5, 28020 Madrid",
+    "https://ucide.org/",
+    "+34 915 708 889",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "pt",
+  "lang": "pt",
+  "name": "Portugal",
+  "scene": "coast",
+  "v": "2:186",
+  "arn": "البرتغال",
+  "mail": true,
+  "view": "atlantic",
+  "nr": [
+   [
+    "Mesquita Central de Lisboa · Comunidade Islâmica de Lisboa",
+    "مسجد لشبونة المركزي · الجالية الإسلامية في لشبونة",
+    "Rua da Mesquita 2, 1070-238 Lisboa",
+    "https://www.comunidadeislamica.pt/",
+    "+351 213 874 142",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "it",
+  "lang": "it",
+  "name": "Italia",
+  "scene": "med",
+  "v": "3:45",
+  "arn": "إيطاليا",
+  "mail": true,
+  "view": "med",
+  "en": "Italy",
+  "nr": [
+   [
+    "Casa della Cultura Musulmana",
+    "دار الثقافة الإسلامية",
+    "Via Padova 144, 20132 Milano",
+    "",
+    "+39 02 2851 0513",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "se",
+  "lang": "sv",
+  "name": "Sverige",
+  "scene": "north",
+  "v": "3:190",
+  "arn": "السويد",
+  "mail": true,
+  "view": "boreal",
+  "en": "Sweden",
+  "nr": [
+   [
+    "Fittja moské · Botkyrka Islamiska Kulturförening",
+    "مسجد فيتيا · الجمعية الثقافية الإسلامية في بوتشيركا",
+    "Tegelbruksvägen 10, 145 53 Norsborg",
+    "https://fittjamoske.se/",
+    "+46 70 590 38 25",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "pl",
+  "lang": "pl",
+  "name": "Polska",
+  "scene": "north",
+  "v": "3:45",
+  "arn": "بولندا",
+  "mail": true,
+  "view": "plain",
+  "en": "Poland",
+  "nr": [
+   [
+    "Muzułmański Związek Religijny w RP",
+    "الاتحاد الديني الإسلامي في بولندا",
+    "ul. Piastowska 13 F, 15-207 Białystok",
+    "https://mzr.pl/",
+    "+48 605 612 137",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ua",
+  "lang": "uk",
+  "name": "Україна",
+  "scene": "north",
+  "v": "94:5",
+  "arn": "أوكرانيا",
+  "mail": true,
+  "view": "plain",
+  "en": "Ukraine",
+  "nr": [
+   "pl"
+  ]
+ },
+ {
+  "id": "ro",
+  "lang": "ro",
+  "name": "România",
+  "scene": "alp",
+  "v": "2:186",
+  "arn": "رومانيا",
+  "mail": true,
+  "view": "alp",
+  "en": "Romania",
+  "nr": [
+   [
+    "Muftiatul Cultului Musulman din România",
+    "دار إفتاء مسلمي رومانيا",
+    "Str. Bogdan Vodă 75, Constanța",
+    "",
+    "+40 241 611 390",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "md",
+  "lang": "ro",
+  "name": "Moldova",
+  "scene": "north",
+  "v": "51:24-27",
+  "arn": "مولدوفا",
+  "mail": true,
+  "view": "plain",
+  "nr": [
+   [
+    "Liga Islamică din Republica Moldova · Moscheea din Chișinău",
+    "الرابطة الإسلامية في مولدوفا · مسجد كيشيناو",
+    "Str. Mesager 9, Chișinău",
+    "",
+    "+373 766 55 361",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "bg",
+  "lang": "bg",
+  "name": "България",
+  "scene": "alp",
+  "v": "96:1-5",
+  "arn": "بلغاريا",
+  "mail": true,
+  "view": "alp",
+  "en": "Bulgaria",
+  "nr": [
+   [
+    "Главно мюфтийство",
+    "دار الإفتاء العامة لمسلمي بلغاريا",
+    "ул. Братя Миладинови 27, 1000 София",
+    "https://grandmufti.bg/",
+    "+359 2 981 60 01",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "mk",
+  "lang": "mk",
+  "name": "Северна Македонија",
+  "scene": "alp",
+  "v": "49:13",
+  "arn": "مقدونيا الشمالية",
+  "mail": true,
+  "view": "alp",
+  "en": "North Macedonia",
+  "nr": [
+   [
+    "Исламска верска заедница · Bashkësia Fetare Islame",
+    "المشيخة الإسلامية في مقدونيا الشمالية",
+    "ул. Чаирска 52, 1000 Скопје",
+    "https://bfi.mk/",
+    "+389 2 3117 410",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "rs",
+  "lang": "sr",
+  "name": "Србија",
+  "scene": "alp",
+  "v": "2:136",
+  "arn": "صربيا",
+  "mail": true,
+  "view": "alp",
+  "en": "Serbia",
+  "nr": [
+   [
+    "Бајракли џамија · Исламска заједница Србије",
+    "مسجد البيرقلي · المشيخة الإسلامية في صربيا",
+    "Господар Јевремова 11, 11000 Београд",
+    "https://rijaset.rs/",
+    "+381 11 2622 428",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "me",
+  "lang": "sr",
+  "name": "Црна Гора",
+  "scene": "alp",
+  "v": "35:27",
+  "arn": "الجبل الأسود",
+  "mail": true,
+  "view": "alp",
+  "en": "Montenegro",
+  "nr": [
+   [
+    "Islamska zajednica u Crnoj Gori",
+    "المشيخة الإسلامية في الجبل الأسود",
+    "Gojka Radonjića 42, 81000 Podgorica",
+    "https://www.monteislam.com/",
+    "+382 20 622 408",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ba",
+  "lang": "bs",
+  "name": "Bosna i Hercegovina",
+  "scene": "alp",
+  "v": "49:13",
+  "arn": "البوسنة والهرسك",
+  "mail": true,
+  "view": "alp",
+  "en": "Bosnia & Herzegovina",
+  "nr": [
+   [
+    "Rijaset Islamske zajednice u Bosni i Hercegovini",
+    "رئاسة المشيخة الإسلامية في البوسنة والهرسك",
+    "Kovači 36, 71000 Sarajevo",
+    "https://islamskazajednica.ba/",
+    "+387 33 289 700",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "hr",
+  "lang": "hr",
+  "name": "Hrvatska",
+  "scene": "med",
+  "v": "3:45",
+  "arn": "كرواتيا",
+  "mail": true,
+  "view": "med",
+  "en": "Croatia",
+  "nr": [
+   [
+    "Islamski centar Zagreb",
+    "المركز الإسلامي في زغرب",
+    "Gavellina ulica 40, 10000 Zagreb",
+    "https://www.islamska-zajednica.hr/",
+    "+385 1 61 37 163",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "al",
+  "lang": "sq",
+  "name": "Shqipëria",
+  "scene": "alp",
+  "v": "49:13",
+  "arn": "ألبانيا",
+  "mail": true,
+  "view": "alp",
+  "en": "Albania",
+  "nr": [
+   [
+    "Komuniteti Mysliman i Shqipërisë",
+    "المشيخة الإسلامية في ألبانيا",
+    "Rr. George W. Bush 50, Tiranë",
+    "https://www.kmsh.al/",
+    "+355 4 433 0365",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "lt",
+  "lang": "lt",
+  "name": "Lietuva",
+  "scene": "north",
+  "v": "30:22",
+  "arn": "ليتوانيا",
+  "mail": true,
+  "view": "plain",
+  "en": "Lithuania",
+  "nr": [
+   [
+    "Kauno mečetė · Kauno miesto musulmonų religinė bendruomenė",
+    "مسجد كاوناس · جماعة مسلمي مدينة كاوناس",
+    "Totorių g. 6, 44236 Kaunas",
+    "https://www.kaunomecete.lt/",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ad",
+  "lang": "ca",
+  "name": "Andorra",
+  "scene": "alp",
+  "v": "16:15",
+  "arn": "أندورا",
+  "mail": true,
+  "view": "alp",
+  "nr": [
+   [
+    "Associació Centre Cultural Islàmic",
+    "جمعية المركز الثقافي الإسلامي",
+    "Carrer Terravella 17, baixos, AD500 Andorra la Vella",
+    "",
+    "+376 343 020",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "hu",
+  "lang": "hu",
+  "name": "Magyarország",
+  "scene": "north",
+  "v": "30:22",
+  "arn": "المجر",
+  "mail": true,
+  "view": "plain",
+  "en": "Hungary",
+  "nr": [
+   [
+    "Magyar Iszlám Közösség",
+    "الجماعة الإسلامية المجرية",
+    "1141 Budapest, Paskál utca 60",
+    "https://magyariszlam.hu/",
+    "+36 30 684 6213",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cz",
+  "lang": "cs",
+  "name": "Česko",
+  "scene": "north",
+  "v": "3:190",
+  "arn": "التشيك",
+  "mail": true,
+  "view": "oak",
+  "en": "Czechia",
+  "nr": [
+   "sk"
+  ]
+ },
+ {
+  "id": "dk",
+  "lang": "da",
+  "name": "Danmark",
+  "scene": "north",
+  "v": "13:28",
+  "arn": "الدنمارك",
+  "mail": true,
+  "view": "oak",
+  "en": "Denmark",
+  "nr": [
+   [
+    "Dansk Islamisk Center",
+    "المركز الإسلامي الدنماركي",
+    "Bernhard Bangs Allé 23, 1., 2000 Frederiksberg",
+    "https://dicenter.dk/",
+    "+45 31 39 36 03",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "no",
+  "lang": "no",
+  "name": "Norge",
+  "scene": "north",
+  "v": "3:190",
+  "arn": "النرويج",
+  "mail": true,
+  "view": "boreal",
+  "en": "Norway",
+  "nr": [
+   [
+    "Islamsk Råd Norge",
+    "المجلس الإسلامي في النرويج",
+    "Åkebergveien 30, 0650 Oslo",
+    "https://irn.no/",
+    "+47 484 86 400",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "fi",
+  "lang": "fi",
+  "name": "Suomi",
+  "scene": "north",
+  "v": "13:28",
+  "arn": "فنلندا",
+  "mail": true,
+  "view": "boreal",
+  "en": "Finland",
+  "nr": [
+   [
+    "Helsinki Islam-keskus",
+    "مركز هلسنكي الإسلامي",
+    "Veturitori 2, 00520 Helsinki",
+    "https://www.hic.fi/",
+    "+358 45 128 2818",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "sk",
+  "lang": "sk",
+  "name": "Slovensko",
+  "scene": "alp",
+  "v": "3:45",
+  "arn": "سلوفاكيا",
+  "mail": true,
+  "view": "alp",
+  "en": "Slovakia",
+  "nr": [
+   [
+    "Islamská nadácia na Slovensku",
+    "المؤسسة الإسلامية في سلوفاكيا",
+    "Obchodná 556/31, 811 06 Bratislava",
+    "https://www.islamonline.sk/",
+    "+421 944 560 161",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "et",
+  "lang": "am",
+  "name": "ኢትዮጵያ",
+  "scene": "high",
+  "v": "49:13",
+  "arn": "إثيوبيا",
+  "en": "Ethiopia",
+  "nr": [
+   [
+    "Ethiopian Islamic Affairs Supreme Council",
+    "المجلس الأعلى للشؤون الإسلامية في إثيوبيا",
+    "Kolfe Keranyo, Addis Ababa",
+    "",
+    "+251 113 725 965",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ke",
+  "lang": "sw",
+  "name": "Kenya",
+  "scene": "savanna",
+  "v": "2:186",
+  "arn": "كينيا",
+  "nr": [
+   [
+    "Jamia Mosque Nairobi",
+    "المسجد الجامع بنيروبي",
+    "Banda Street, Nairobi",
+    "https://jamiamosque.co.ke/",
+    "+254 786 786 060",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "tz",
+  "lang": "sw",
+  "name": "Tanzania",
+  "scene": "coast",
+  "v": "49:13",
+  "arn": "تنزانيا",
+  "nr": [
+   [
+    "Masjid Mtoro",
+    "مسجد متورو",
+    "Mahiwa Street, Kariakoo, Dar es Salaam",
+    "",
+    "+255 716 050 513",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ug",
+  "lang": "en",
+  "name": "Uganda",
+  "scene": "high",
+  "v": "17:23",
+  "arn": "أوغندا",
+  "nr": [
+   [
+    "Uganda Muslim Supreme Council · National Mosque",
+    "المجلس الأعلى لمسلمي أوغندا · المسجد الوطني",
+    "23-25 Old Kampala Road, Kampala",
+    "https://umsc.or.ug/",
+    "+256 701 857 922",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "rw",
+  "lang": "en",
+  "name": "Rwanda",
+  "scene": "high",
+  "v": "49:13",
+  "arn": "رواندا",
+  "nr": [
+   [
+    "Rwanda Muslim Community",
+    "جماعة مسلمي رواندا",
+    "KK 787 St, Kigali",
+    "",
+    "+250 788 308 436",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "gh",
+  "lang": "en",
+  "name": "Ghana",
+  "scene": "savanna",
+  "v": "50:16",
+  "arn": "غانا",
+  "nr": [
+   [
+    "Ghana Muslim Mission",
+    "البعثة الإسلامية الغانية",
+    "Korle Gonno, Accra",
+    "https://ghanamuslimmission.net/",
+    "+233 535 018 152",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ng",
+  "lang": "en",
+  "name": "Nigeria",
+  "scene": "savanna",
+  "v": "3:64",
+  "arn": "نيجيريا",
+  "nr": [
+   [
+    "Islamic Education Trust",
+    "مؤسسة التعليم الإسلامي",
+    "3 Ilmi Avenue, Minna 920101",
+    "https://ietonline.org/",
+    "+234 803 785 0123",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "za",
+  "lang": "en",
+  "name": "South Africa",
+  "scene": "savanna",
+  "v": "17:70",
+  "arn": "جنوب إفريقيا",
+  "nr": [
+   [
+    "Discover Islam",
+    "اكتشف الإسلام",
+    "506 Lansdowne Road, Lansdowne, Cape Town",
+    "https://discoverislam.co.za/",
+    "+27 81 502 1984",
+    "m"
+   ]
+  ]
+ },
+ {
+  "id": "zw",
+  "lang": "en",
+  "name": "Zimbabwe",
+  "scene": "savanna",
+  "v": "94:5",
+  "arn": "زيمبابوي",
+  "nr": [
+   [
+    "Masjid E Noor",
+    "مسجد النور",
+    "47 Wyvern Avenue, Harare",
+    "",
+    "+263 77 257 2189",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "zm",
+  "lang": "en",
+  "name": "Zambia",
+  "scene": "savanna",
+  "v": "17:23",
+  "arn": "زامبيا",
+  "nr": [
+   [
+    "JAAME Masjid",
+    "المسجد الجامع",
+    "Burma Road, Lusaka",
+    "",
+    "+260 211 224 749",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "bw",
+  "lang": "en",
+  "name": "Botswana",
+  "scene": "savanna",
+  "v": "42:28",
+  "arn": "بوتسوانا",
+  "nr": [
+   [
+    "Botswana Muslim Association · Jamia Masjid",
+    "جمعية مسلمي بوتسوانا · المسجد الجامع",
+    "Notwane Road, Gaborone",
+    "https://bma.org.bw/",
+    "+267 318 4141",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "na",
+  "lang": "en",
+  "name": "Namibia",
+  "scene": "savanna",
+  "v": "50:6",
+  "arn": "ناميبيا",
+  "nr": [
+   [
+    "Windhoek Islamic Centre",
+    "المركز الإسلامي في ويندهوك",
+    "C3JG+4F9, Windhoek",
+    "",
+    "+264 61 271 927",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "mw",
+  "lang": "en",
+  "name": "Malawi",
+  "scene": "high",
+  "v": "49:13",
+  "arn": "ملاوي",
+  "nr": [
+   [
+    "Muslim Association of Malawi",
+    "جمعية مسلمي ملاوي",
+    "P.O. Box 497, Blantyre",
+    "https://mam.org.mw/",
+    "+265 999 821 200",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cm",
+  "lang": "fr",
+  "name": "Cameroun",
+  "scene": "high",
+  "v": "30:22",
+  "arn": "الكاميرون",
+  "en": "Cameroon",
+  "nr": [
+   [
+    "Mosquée centrale de Yaoundé",
+    "المسجد المركزي في ياوندي",
+    "VGQ9+MFV, Yaoundé",
+    "",
+    "+237 6 91 77 89 32",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cd",
+  "lang": "fr",
+  "name": "RD Congo",
+  "scene": "forest",
+  "v": "94:5",
+  "arn": "الكونغو الديمقراطية",
+  "en": "Congo (DRC)",
+  "nr": [
+   "cg",
+   "rw"
+  ]
+ },
+ {
+  "id": "cg",
+  "lang": "fr",
+  "name": "Congo",
+  "scene": "forest",
+  "v": "50:16",
+  "arn": "الكونغو",
+  "en": "Congo (Republic)",
+  "nr": [
+   [
+    "Mosquée Salam",
+    "مسجد السلام",
+    "6V88+4X5, Pointe-Noire",
+    "",
+    "+242 05 553 42 33",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ga",
+  "lang": "fr",
+  "name": "Gabon",
+  "scene": "forest",
+  "v": "3:190",
+  "arn": "الغابون",
+  "nr": [
+   [
+    "Mosquée Hassan II",
+    "مسجد الحسن الثاني",
+    "Rue du Gouverneur Balley, Libreville",
+    "",
+    "+241 74 92 02 61",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "bi",
+  "lang": "fr",
+  "name": "Burundi",
+  "scene": "high",
+  "v": "49:13",
+  "arn": "بوروندي",
+  "nr": [
+   [
+    "Masjid Nuur",
+    "مسجد النور",
+    "5e Avenue, Buyenzi, Bujumbura",
+    "",
+    "+257 69 554 433",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ci",
+  "lang": "fr",
+  "name": "Côte d’Ivoire",
+  "scene": "coast",
+  "v": "3:64",
+  "arn": "ساحل العاج",
+  "nr": [
+   [
+    "Mosquée Salam du Plateau",
+    "مسجد السلام في البلاتو",
+    "Avenue Crosson Duplessis, Le Plateau, Abidjan",
+    "",
+    "+225 05 05 66 33 17",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "tg",
+  "lang": "fr",
+  "name": "Togo",
+  "scene": "savanna",
+  "v": "32:7",
+  "arn": "توغو",
+  "nr": [
+   [
+    "Grande Mosquée de Gblinkomé",
+    "المسجد الكبير في غبلينكومي",
+    "55PM+HJX, Lomé",
+    "",
+    "+228 90 04 05 27",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "bj",
+  "lang": "fr",
+  "name": "Bénin",
+  "scene": "coast",
+  "v": "16:80",
+  "arn": "بنين",
+  "en": "Benin",
+  "nr": [
+   [
+    "Grande Mosquée de Zongo",
+    "المسجد الكبير في زونغو",
+    "9C4G+Q8G, Cotonou",
+    "",
+    "+229 01 97 22 20 01",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "mg",
+  "lang": "fr",
+  "name": "Madagascar",
+  "scene": "coast",
+  "v": "17:23",
+  "arn": "مدغشقر",
+  "nr": [
+   [
+    "Noor Al-Islam",
+    "مسجد نور الإسلام",
+    "43 Lalana Ratsimilaho, Antananarivo",
+    "",
+    "+261 34 20 192 12",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ao",
+  "lang": "pt",
+  "name": "Angola",
+  "scene": "coast",
+  "v": "17:70",
+  "arn": "أنغولا",
+  "nr": [
+   "cg",
+   "pt"
+  ]
+ },
+ {
+  "id": "mz",
+  "lang": "pt",
+  "name": "Moçambique",
+  "scene": "coast",
+  "v": "30:22",
+  "arn": "موزمبيق",
+  "en": "Mozambique",
+  "nr": [
+   [
+    "Masjid Fuyudhul-Isslam",
+    "مسجد فيوض الإسلام",
+    "Avenida da Malhangalene, Maputo",
+    "",
+    "+258 84 245 2514",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cv",
+  "lang": "pt",
+  "name": "Cabo Verde",
+  "scene": "coast",
+  "v": "3:190",
+  "arn": "الرأس الأخضر",
+  "en": "Cape Verde",
+  "nr": [
+   [
+    "Comunidade Islâmica de Cabo Verde",
+    "الجالية الإسلامية في الرأس الأخضر",
+    "Achada São Filipe, Praia",
+    "",
+    "+238 264 76 84",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "gq",
+  "lang": "es",
+  "name": "Guinea Ecuatorial",
+  "scene": "forest",
+  "v": "50:16",
+  "arn": "غينيا الاستوائية",
+  "en": "Equatorial Guinea",
+  "nr": [
+   [
+    "Mezquita de Malabo",
+    "مسجد مالابو",
+    "PP98+X9M, Malabo",
+    "",
+    "+240 222 517 000",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "us",
+  "lang": "en",
+  "name": "United States",
+  "scene": "alp",
+  "v": "13:28",
+  "arn": "الولايات المتحدة",
+  "nr": [
+   [
+    "Islamic Society of Greater Houston",
+    "الجمعية الإسلامية في هيوستن الكبرى",
+    "3110 Eastside Street, Houston, TX 77098",
+    "https://isgh.org/",
+    "+1 713 524 6615",
+    "m"
+   ]
+  ]
+ },
+ {
+  "id": "ca",
+  "lang": "en",
+  "name": "Canada",
+  "scene": "alp",
+  "v": "49:13",
+  "arn": "كندا",
+  "nr": [
+   [
+    "Al Rashid Mosque",
+    "مسجد الرشيد",
+    "13070 113 Street NW, Edmonton, AB T5E 5A8",
+    "https://alrashidmosque.ca/",
+    "+1 780 451 6694",
+    "m"
+   ]
+  ]
+ },
+ {
+  "id": "br",
+  "lang": "pt",
+  "name": "Brasil",
+  "scene": "forest",
+  "v": "39:53",
+  "arn": "البرازيل",
+  "en": "Brazil",
+  "nr": [
+   [
+    "Mesquita Brasil",
+    "مسجد البرازيل",
+    "Rua Barão de Jaguará 632, Cambuci, São Paulo, 01520-010",
+    "https://mesquitabrasil.com.br/",
+    "+55 11 3208 6789",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "mx",
+  "lang": "es",
+  "name": "México",
+  "scene": "high",
+  "v": "3:45",
+  "arn": "المكسيك",
+  "en": "Mexico",
+  "nr": [
+   [
+    "Centro Educativo de la Comunidad Musulmana · Mezquita de Polanco",
+    "المركز التعليمي للجالية المسلمة · مسجد بولانكو",
+    "Calle Euclides 25, Anzures, 11590 Ciudad de México",
+    "",
+    "+52 55 5545 2558",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "jm",
+  "lang": "en",
+  "name": "Jamaica",
+  "scene": "coast",
+  "v": "4:1",
+  "arn": "جامايكا",
+  "nr": [
+   [
+    "Islamic Council of Jamaica",
+    "المجلس الإسلامي في جامايكا",
+    "24 South Camp Road, Kingston",
+    "",
+    "+1 876 648 9545",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "tt",
+  "lang": "en",
+  "name": "Trinidad and Tobago",
+  "scene": "coast",
+  "v": "49:13",
+  "arn": "ترينيداد وتوباغو",
+  "nr": [
+   [
+    "San Fernando Jama Masjid · Anjuman Sunnat-ul-Jamaat Association",
+    "المسجد الجامع في سان فرناندو · جمعية أهل السنة والجماعة",
+    "66-68 Mucurapo Street, San Fernando",
+    "",
+    "+1 868 680 3801",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "gy",
+  "lang": "en",
+  "name": "Guyana",
+  "scene": "forest",
+  "v": "39:21",
+  "arn": "غيانا",
+  "nr": [
+   [
+    "Central Islamic Organisation of Guyana",
+    "المنظمة الإسلامية المركزية في غيانا",
+    "RR9W+6V2, Georgetown",
+    "",
+    "+592 225 8654",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ht",
+  "lang": "fr",
+  "name": "Haïti",
+  "scene": "coast",
+  "v": "17:70",
+  "arn": "هايتي",
+  "en": "Haiti",
+  "nr": [
+   [
+    "Mosquée At-Tawheed",
+    "مسجد التوحيد",
+    "96, avenue Lamartinière, Port-au-Prince",
+    "",
+    "+509 4478 2702",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ar",
+  "lang": "es",
+  "name": "Argentina",
+  "scene": "savanna",
+  "v": "49:13",
+  "arn": "الأرجنتين",
+  "nr": [
+   [
+    "Centro Islámico de la República Argentina",
+    "المركز الإسلامي في جمهورية الأرجنتين",
+    "Av. San Juan 3053, C1221 Buenos Aires",
+    "",
+    "+54 11 4931 3577",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "bo",
+  "lang": "es",
+  "name": "Bolivia",
+  "scene": "high",
+  "v": "3:190",
+  "arn": "بوليفيا",
+  "nr": [
+   [
+    "Centro Islámico Boliviano",
+    "المركز الإسلامي البوليفي",
+    "Calle San Joaquín 2815, Santa Cruz de la Sierra",
+    "",
+    "+591 7733 7330",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cl",
+  "lang": "es",
+  "name": "Chile",
+  "scene": "high",
+  "v": "25:61",
+  "arn": "تشيلي",
+  "nr": [
+   [
+    "Centro Islámico de Chile · Mezquita As-Salam",
+    "المركز الإسلامي في تشيلي · مسجد السلام",
+    "Campoamor 2975, Ñuñoa, Santiago",
+    "",
+    "+56 2 2343 1376",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "co",
+  "lang": "es",
+  "name": "Colombia",
+  "scene": "high",
+  "v": "30:22",
+  "arn": "كولومبيا",
+  "nr": [
+   [
+    "Mezquita Abou Bakr Alsiddiq",
+    "مسجد أبي بكر الصديق",
+    "Cra. 49a #80-54, Bogotá",
+    "",
+    "+57 316 493 6694",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cr",
+  "lang": "es",
+  "name": "Costa Rica",
+  "scene": "forest",
+  "v": "13:28",
+  "arn": "كوستاريكا",
+  "nr": [
+   [
+    "Mezquita Omar · Centro Cultural Musulmán de Costa Rica",
+    "مسجد عمر · المركز الثقافي الإسلامي في كوستاريكا",
+    "San José, Costa Rica",
+    "",
+    "+506 7175 4081",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "cu",
+  "lang": "es",
+  "name": "Cuba",
+  "scene": "coast",
+  "v": "41:34",
+  "arn": "كوبا",
+  "quiet": true
+ },
+ {
+  "id": "do",
+  "lang": "es",
+  "name": "República Dominicana",
+  "scene": "coast",
+  "v": "17:23",
+  "arn": "جمهورية الدومينيكان",
+  "en": "Dominican Republic",
+  "nr": [
+   [
+    "Masjid Al-Noor · Círculo Islámico",
+    "مسجد النور · الدائرة الإسلامية",
+    "Av. Francia 66, Santo Domingo 10201",
+    "",
+    "+1 809 686 2492",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ec",
+  "lang": "es",
+  "name": "Ecuador",
+  "scene": "high",
+  "v": "3:190",
+  "arn": "الإكوادور",
+  "nr": [
+   [
+    "Centro Islámico del Ecuador · Mezquita Assalam",
+    "المركز الإسلامي في الإكوادور · مسجد السلام",
+    "Calle 18 de Septiembre E8-61 y Leónidas Plaza, Quito",
+    "",
+    "+593 2 223 7654",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "sv",
+  "lang": "es",
+  "name": "El Salvador",
+  "scene": "high",
+  "v": "3:45",
+  "arn": "السلفادور",
+  "nr": [
+   [
+    "Mezquita de la Luz",
+    "مسجد النور",
+    "Avenida España 317, San Salvador",
+    "",
+    "+503 2101 4965",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "gt",
+  "lang": "es",
+  "name": "Guatemala",
+  "scene": "high",
+  "v": "30:22",
+  "arn": "غواتيمالا",
+  "nr": [
+   [
+    "Mezquita Al Daawa Islámica",
+    "مسجد الدعوة الإسلامية",
+    "4a Calle 7-77, zona 9, Ciudad de Guatemala",
+    "",
+    "+502 5353 9843",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "hn",
+  "lang": "es",
+  "name": "Honduras",
+  "scene": "forest",
+  "v": "96:1-5",
+  "arn": "هندوراس",
+  "nr": [
+   [
+    "Comunidad Islámica de Honduras",
+    "الجماعة الإسلامية في هندوراس",
+    "Frente a la Organización Panamericana de la Salud, Tegucigalpa",
+    "",
+    "+504 9791 5602",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ni",
+  "lang": "es",
+  "name": "Nicaragua",
+  "scene": "coast",
+  "v": "20:55",
+  "arn": "نيكاراغوا",
+  "quiet": true
+ },
+ {
+  "id": "pa",
+  "lang": "es",
+  "name": "Panamá",
+  "scene": "coast",
+  "v": "49:13",
+  "arn": "بنما",
+  "en": "Panama",
+  "nr": [
+   [
+    "Jama Mezquita · Fundación Islámica de Panamá",
+    "المسجد الجامع · المؤسسة الإسلامية في بنما",
+    "Calle 30 Este, Ciudad de Panamá",
+    "https://islamenpanama.com/",
+    "+507 6997 9646",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "py",
+  "lang": "es",
+  "name": "Paraguay",
+  "scene": "savanna",
+  "v": "30:22",
+  "arn": "باراغواي",
+  "nr": [
+   [
+    "Centro Benéfico Cultural Islámico de Asunción",
+    "المركز الخيري الثقافي الإسلامي في أسونسيون",
+    "Iturbe 1659, Asunción",
+    "",
+    "+595 21 372 330",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "pe",
+  "lang": "es",
+  "name": "Perú",
+  "scene": "high",
+  "v": "16:15",
+  "arn": "بيرو",
+  "en": "Peru",
+  "nr": [
+   [
+    "Asociación Islámica del Perú",
+    "الجمعية الإسلامية في بيرو",
+    "Jr. Tacna 556, Magdalena del Mar, Lima 15086",
+    "",
+    "+51 1 263 4447",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "uy",
+  "lang": "es",
+  "name": "Uruguay",
+  "scene": "savanna",
+  "v": "96:1-5",
+  "arn": "أوروغواي",
+  "nr": [
+   [
+    "Centro Islámico del Uruguay",
+    "المركز الإسلامي في أوروغواي",
+    "Soriano esq. Ejido, 11200 Montevideo",
+    "",
+    "+598 2903 3554",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ve",
+  "lang": "es",
+  "name": "Venezuela",
+  "scene": "forest",
+  "v": "39:21",
+  "arn": "فنزويلا",
+  "nr": [
+   [
+    "Mezquita Sheikh Ibrahim Al-Ibrahim",
+    "مسجد الشيخ إبراهيم الإبراهيم",
+    "Av. Amador Bendayán, Quebrada Honda, Los Caobos, Caracas",
+    "",
+    "+58 212 577 4622",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ph",
+  "lang": "tl",
+  "name": "Pilipinas",
+  "scene": "coast",
+  "v": "39:53",
+  "arn": "الفلبين",
+  "en": "Philippines",
+  "nr": [
+   [
+    "Islamic Da’wah Council of the Philippines",
+    "مجلس الدعوة الإسلامية في الفلبين",
+    "Suite 400, FUBC Building, Escolta, Binondo, Manila",
+    "https://www.idcphalal.org/",
+    "+63 2 8245 8456",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "in",
+  "lang": "hi",
+  "name": "भारत",
+  "scene": "himal",
+  "v": "30:22",
+  "arn": "الهند",
+  "quiet": true,
+  "en": "India"
+ },
+ {
+  "id": "np",
+  "lang": "ne",
+  "name": "नेपाल",
+  "scene": "himal",
+  "v": "16:15",
+  "arn": "نيبال",
+  "quiet": true,
+  "w": {
+   "u": "https://www.youtube.com/watch?v=t_KNvr8qBjQ",
+   "t": "حمر النعم | اللغة النيبالية | الإسلام لغة القلوب",
+   "by": "شبكة المجد",
+   "h": {
+    "ar": "شاهد حلقة باللغة النيبالية",
+    "en": "Watch an episode in Nepali",
+    "fr": "Voir un épisode en népalais",
+    "de": "Eine Folge auf Nepalesisch ansehen",
+    "es": "Ver un episodio en nepalí",
+    "pt": "Ver um episódio em nepalês",
+    "it": "Guarda un episodio in nepalese",
+    "nl": "Bekijk een aflevering in het Nepalees",
+    "sv": "Se ett avsnitt på nepalesiska",
+    "uk": "Дивитися випуск непальською мовою",
+    "sw": "Tazama kipindi kwa Kinepali",
+    "am": "በኔፓልኛ የቀረበ አንድ ክፍል ይመልከቱ",
+    "hi": "नेपाली भाषा में एक कार्यक्रम देखें",
+    "ne": "नेपाली भाषामा एउटा कार्यक्रम हेर्नुहोस्",
+    "zh": "观看一期尼泊尔语节目",
+    "ak": "Hwɛ dwumadie bi wɔ Nepali kasa mu",
+    "bg": "Гледайте епизод на непалски език",
+    "bn": "নেপালি ভাষায় একটি পর্ব দেখুন",
+    "bs": "Pogledajte epizodu na nepalskom jeziku",
+    "ca": "Vegeu un episodi en nepalès",
+    "cs": "Podívejte se na díl v nepálštině",
+    "da": "Se et afsnit på nepalesisk",
+    "el": "Δείτε ένα επεισόδιο στα νεπαλικά",
+    "fi": "Katso jakso nepalin kielellä",
+    "ha": "Ku kalli wani shiri da harshen Nepal",
+    "hr": "Pogledajte epizodu na nepalskom jeziku",
+    "hu": "Nézz meg egy epizódot nepáli nyelven",
+    "ja": "ネパール語の​番組を見る",
+    "ka": "უყურეთ გადაცემას ნეპალურ ენაზე",
+    "ko": "네팔어 프로그램 보기",
+    "ln": "Tala eteni moko na linepali",
+    "lt": "Žiūrėkite laidą nepalų kalba",
+    "mk": "Гледајте епизода на непалски јазик",
+    "ml": "നേപ്പാളി ഭാഷയിലുള്ള ഒരു എപ്പിസോഡ് കാണുക",
+    "no": "Se en episode på nepali",
+    "om": "Sagantaa Afaan Neeppaaliitiin daawwadhaa",
+    "pl": "Obejrzyj odcinek po nepalsku",
+    "rn": "Raba ikiganiro mu kinepali",
+    "ro": "Urmărește un episod în limba nepaleză",
+    "ru": "Смотреть выпуск на непальском языке",
+    "rw": "Reba ikiganiro mu Kinepali",
+    "sk": "Pozrite si časť v nepálčine",
+    "so": "Daawo qayb ku baxda Af-Nebaali",
+    "sq": "Shikoni një episod në gjuhën nepaleze",
+    "sr": "Погледајте епизоду на непалском језику",
+    "ta": "நேபாளி மொழியில் ஒரு நிகழ்ச்சியைப் பாருங்கள்",
+    "te": "నేపాలీ భాషలో ఒక ఎపిసోడ్ చూడండి",
+    "th": "ดูรายการในภาษาเนปาล",
+    "tl": "Manood ng isang episode sa wikang Nepali",
+    "vi": "Xem một tập bằng tiếng Nepal",
+    "yo": "Ẹ wo ètò kan ní èdè Nepali"
+   }
+  },
+  "en": "Nepal"
+ },
+ {
+  "id": "cn",
+  "lang": "zh",
+  "name": "中国",
+  "scene": "himal",
+  "v": "17:23",
+  "arn": "الصين",
+  "quiet": true,
+  "en": "China"
+ },
+ {
+  "id": "ru",
+  "lang": "ru",
+  "name": "Россия",
+  "scene": "north",
+  "v": "49:13",
+  "arn": "روسيا",
+  "quiet": true,
+  "view": "boreal",
+  "en": "Russia"
+ },
+ {
+  "id": "gr",
+  "lang": "el",
+  "name": "Ελλάδα",
+  "scene": "med",
+  "v": "3:190",
+  "arn": "اليونان",
+  "quiet": true,
+  "view": "med",
+  "en": "Greece"
+ },
+ {
+  "id": "jp",
+  "lang": "ja",
+  "name": "日本",
+  "scene": "coast",
+  "v": "17:23",
+  "arn": "اليابان",
+  "mail": true,
+  "en": "Japan",
+  "nr": [
+   [
+    "宗教法人日本ムスリム協会 · Japan Muslim Association",
+    "جمعية مسلمي اليابان",
+    "3-17-23 Higashi-Gotanda, Shinagawa-ku, Tokyo 141-0022",
+    "https://www.muslim.or.jp/",
+    "+81 3 6277 3561",
+    "s"
+   ]
+  ]
+ },
+ {
+  "id": "th",
+  "lang": "th",
+  "name": "ประเทศไทย",
+  "scene": "forest",
+  "v": "13:28",
+  "arn": "تايلاند",
+  "mail": true,
+  "en": "Thailand",
+  "nr": [
+   [
+    "มูลนิธิเพื่อศูนย์กลางอิสลามแห่งประเทศไทย · The Foundation of the Islamic Centre of Thailand",
+    "مؤسسة المركز الإسلامي في تايلاند",
+    "2 Ramkhamhaeng Road, Suan Luang, Bangkok 10250",
+    "",
+    "+66 2 314 5638",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "ge",
+  "lang": "ka",
+  "name": "საქართველო",
+  "scene": "himal",
+  "v": "96:1-5",
+  "arn": "جورجيا",
+  "mail": true,
+  "en": "Georgia",
+  "nr": [
+   "ro"
+  ]
+ },
+ {
+  "id": "au",
+  "lang": "en",
+  "name": "Australia",
+  "scene": "savanna",
+  "v": "88:17-20",
+  "arn": "أستراليا",
+  "nr": [
+   [
+    "Adelaide Mosque · Adelaide Mosque Islamic Society of South Australia",
+    "مسجد أديلايد · جمعية مسجد أديلايد الإسلامية",
+    "20-28 Little Gilbert Street, Adelaide SA 5000",
+    "https://adelaidecitymosque.org.au/",
+    "+61 8 8231 6443",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "nz",
+  "lang": "en",
+  "name": "New Zealand",
+  "scene": "alp",
+  "v": "30:48",
+  "arn": "نيوزيلندا",
+  "nr": [
+   [
+    "Federation of Islamic Associations of New Zealand",
+    "اتحاد الجمعيات الإسلامية في نيوزيلندا",
+    "7-11 Queens Drive, Kilbirnie, Wellington 6022",
+    "https://fianz.com/",
+    "+64 4 387 8023",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "vn",
+  "lang": "vi",
+  "name": "Việt Nam",
+  "scene": "coast",
+  "v": "39:21",
+  "arn": "فيتنام",
+  "quiet": true,
+  "en": "Vietnam"
+ },
+ {
+  "id": "kr",
+  "lang": "ko",
+  "name": "대한민국",
+  "scene": "coast",
+  "v": "17:23",
+  "arn": "كوريا الجنوبية",
+  "mail": true,
+  "en": "South Korea",
+  "nr": [
+   [
+    "한국이슬람교 · 서울중앙성원",
+    "اتحاد مسلمي كوريا · مسجد سول المركزي",
+    "서울시 용산구 우사단로10길 39",
+    "https://www.koreaislam.org/",
+    "+82 2 793 6908",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "kp",
+  "lang": "ko",
+  "name": "조선 (북한)",
+  "scene": "alp",
+  "v": "35:27",
+  "arn": "كوريا الشمالية",
+  "quiet": true,
+  "en": "North Korea"
+ }
+]

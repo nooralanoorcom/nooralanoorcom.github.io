@@ -1,0 +1,94 @@
+:root{--ui:'Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;
+--rd:'Source Serif 4','Salla','Amiri Ar',Georgia,serif;}
+html[lang=am]{--ui:'Noto Sans Ethiopic','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Ethiopic','Serif Xt','Salla','Amiri Ar',serif}
+html:is([lang=hi],[lang=ne]){--ui:'Anek Devanagari','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Devanagari Hindi','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=bn]{--ui:'Anek Bangla','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Bangla','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ta]{--ui:'Anek Tamil','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Tamil','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=te]{--ui:'Anek Telugu','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Telugu','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ml]{--ui:'Anek Malayalam','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Malayalam','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=th]{--ui:'Anuphan','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Thai','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ka]{--ui:'Noto Sans Georgian','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Georgian','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=vi]{--ui:'Onest Vi','Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Source Serif 4 Vi','Source Serif 4','Salla','Amiri Ar',Georgia,serif}
+html[lang=yo]{--ui:'Onest Vi','Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Source Serif 4 Vi','Source Serif 4','Noto Serif','Salla','Amiri Ar',Georgia,serif}
+html:is([lang=ha],[lang=ak]){--ui:'Onest','Onest Vi','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Noto Serif','Source Serif 4','Salla','Amiri Ar',Georgia,serif}
+html[lang=bn] body{word-spacing:.070em}
+html[lang=zh]{--ui:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','WenQuanYi Zen Hei','Onest','Inter',system-ui,sans-serif;--rd:'Songti SC','Noto Serif CJK SC','Noto Serif SC','Source Han Serif SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ja]{--ui:'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Source Han Sans JP','Meiryo','Yu Gothic','Onest','Inter',system-ui,sans-serif;--rd:'Hiragino Mincho ProN','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP','Yu Mincho','Hiragino Sans','Meiryo','Noto Sans CJK JP','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ko]{--ui:'Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Source Han Sans KR','Malgun Gothic','Onest','Inter',system-ui,sans-serif;--rd:'Noto Serif KR','Noto Serif CJK KR','Source Han Serif KR','Nanum Myeongjo','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ko] body{word-break:keep-all;overflow-wrap:break-word}
+html:is([lang=zh],[lang=ja]) :is(h1,h2,h3,.rt,.rs,.tag,.btn,.auH,.kick,.go,.chip){word-break:keep-all;overflow-wrap:break-word;letter-spacing:0}
+html[lang=ja] :is(h1,h2,h3,.rt,.rs,.tag,.btn,.auH,.kick,.go,.chip){font-feature-settings:"palt"}
+html[lang=ja] body{line-break:strict}
+body{font-size:17px;line-height:1.620}
+h1{font:800 clamp(2.050rem,9.400vw,3.300rem)/1.140 var(--ui);letter-spacing:-.022em;text-wrap:balance}
+.top h1{padding-block:.260em .100em;margin-block-start:-.260em}
+.lead{margin-block-start:4px;font-size:1.060rem;line-height:1.500}
+.go{font-size:1.060rem;line-height:1.250;padding-block:9px}
+#pick{max-width:calc(100vw - 2*var(--pad));min-height:56px;text-align:start}
+#pick small{display:inline-block;padding-block:3px;font-size:.780rem;vertical-align:.060em}
+.go.alt{font-size:1rem;gap:8px}
+h2{font-size:clamp(1.420rem,5.800vw,1.900rem);line-height:1.220;letter-spacing:-.012em;text-wrap:balance}
+.mean,.care{font-size:.960rem;line-height:1.550;text-wrap:pretty}
+.mean{text-wrap:balance}
+.b{font-size:.860rem;overflow-wrap:anywhere;hyphens:auto}
+.by{font-size:.980rem}
+.epi blockquote{font:600 clamp(1.280rem,5.500vw,1.780rem)/1.480 var(--rd)}
+.pb{font-size:1.080em;line-height:1}
+.cite{font-weight:600;font-size:.820rem}
+.cite .own{flex:1 1 14rem;min-width:0}
+.rules li{font-size:1rem;line-height:1.550}
+.med{width:112px;margin-block-end:14px}
+.med::before{inset:19%}
+.med i{font:800 1.500rem/1 var(--ui);font-style:normal}
+.man h3{max-width:22em;margin:0 auto 24px;text-align:center;font:800 clamp(1.200rem,5vw,1.450rem)/1.300 var(--ui);color:#f4ecd9;text-wrap:balance}
+.vb{padding:18px 18px 19px;border-radius:24px;border:1px solid rgba(150,166,245,.210);background:linear-gradient(180deg,#151c48,#0b1031);box-shadow:0 1px 0 rgba(255,255,255,.070) inset,0 24px 44px -34px #000}
+.q .ar{padding:0 0 12px;border:0;border-radius:0;background:none;box-shadow:none;font-size:1.560rem;line-height:2.200}
+.tn{padding-block-start:14px;border-block-start:1px solid rgba(240,197,106,.240);font:400 1.090rem/1.640 var(--rd);color:#f2eee2}
+.tn p+p{margin-block-start:.450em}
+.tn .n{font:800 .740em/1 var(--ui);color:var(--gold);vertical-align:.160em}
+.ast{font-size:.700em;opacity:.550;vertical-align:.300em}
+.fn{margin-block-start:13px;padding-block-start:11px;border-block-start:1px dashed rgba(174,182,222,.260);font:400 .860rem/1.600 var(--rd);color:#b9c1e6;overflow-wrap:anywhere}
+.ht{font:400 1.090rem/1.680 var(--rd)}
+.more summary{font-size:.960rem}
+.body{font:400 1rem/1.680 var(--rd)}
+.body .cite{font:600 .820rem/1.500 var(--ui)}
+.end .vb{padding:0;border:0;background:none;box-shadow:none;text-align:center}
+.end .q .ar{padding-block-end:10px;font-size:clamp(1.520rem,6.200vw,2.100rem);line-height:2.200}
+.end .tn{max-width:32rem;margin-inline:auto;border:0;padding-block-start:4px;font-size:1.140rem;text-wrap:pretty}
+.end .fn{text-align:start}
+footer{font-size:.900rem}
+.so span{display:inline}
+.seg button{font-size:.980rem;padding-block:5px}
+.gr button,.gr a{font-size:1rem;padding-block:7px;line-height:1.350}
+.fd input{font-size:1rem;padding-block-end:0}
+.lh h2{font-size:1.120rem}
+.oth{font-size:.960rem;text-wrap:balance}
+.lg{font-weight:600;font-size:.880rem;padding-block-end:4px}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=am],[lang=ka]) :is(h1,h2,.man h3){letter-spacing:0;line-height:1.360}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=am]) :is(.tn,.ht,.body){line-height:1.850}
+html:is([lang=hi],[lang=ne],[lang=bn],[lang=ta],[lang=te],[lang=ml],[lang=th],[lang=am]) .epi blockquote{line-height:1.700}
+html:is([lang=ta],[lang=ml],[lang=ka]) h1{font-size:clamp(1.750rem,7.800vw,2.900rem)}
+@media(max-width:559px){html:is([lang=bg],[lang=ru]) h1{font-size:clamp(1.700rem,8.800vw,3.300rem)}}
+.top{--k:255px}
+html:is([lang=ru],[lang=de],[lang=ka],[lang=ml]) .top{--k:284px}
+html:is([lang=te],[lang=tl]) .top{--k:298px}
+html[lang=bg] .top{--k:310px}
+html[lang=mk] .top{--k:322px}
+html[lang=ta] .top{--k:333px}
+html[lang=vi] .top{--k:267px}
+@media(max-width:339px){.top{--k:283px}
+html:is([lang=de],[lang=el],[lang=bg],[lang=mk],[lang=tl],[lang=te]) .top{--k:309px}
+html:is([lang=ml],[lang=ka],[lang=ru]) .top{--k:287px}
+html[lang=ta] .top{--k:351px}}
+@media(max-width:559px){@supports (height:1svh){.top{--e:min(100vw,58svh,620px,calc((100svh - var(--k) - 14px)*1.093))}}}
+html[lang=vi] :is(h1,h2,.man h3){line-height:1.260}
+html[lang=ja] :is(h3,.lead,.mean,.go,.b,.oth,.epi blockquote){word-break:keep-all;overflow-wrap:anywhere}
+html[lang=ja] :is(.rules li,.care,.ht,.tn,.end .tn){word-break:auto-phrase}
+@media(min-width:960px){
+.top h1{font-size:clamp(3rem,4.600vw,4.200rem)}
+.top .lead{font-size:1.220rem}
+html:is([lang=ta],[lang=ml],[lang=ka]) .top h1{font-size:clamp(2.500rem,3.700vw,3.300rem)}
+.med{width:132px}
+.vb{padding:24px 30px 26px}
+}
+@media(max-height:480px) and (min-width:560px) and (max-width:959px){.top h1{font-size:1.900rem}.top .lead{font-size:.950rem}html:is([lang=ta],[lang=ml],[lang=ka]) .top h1{font-size:1.640rem}}

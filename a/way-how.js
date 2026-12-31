@@ -1,0 +1,1 @@
+const l=new URLSearchParams(location.search).get('l'),L=["en","fr","de","es","pt","it","nl","sv","uk","sw","am","hi","ne","ar","zh","ru","el","ro","bg","mk","sr","bs","hr","sq","lt","ca","hu","cs","da","pl","no","fi","sk","bn","ta","te","ml","tl","vi","th","ja","ko","ka","ha","rw","yo","om","so","rn","ln","ak"];location.replace('/how-'+(L.includes(l)?l:'en')+location.hash);

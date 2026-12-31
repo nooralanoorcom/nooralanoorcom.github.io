@@ -1,0 +1,58 @@
+:root{--ui:'Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;
+--rd:'Source Serif 4','Salla','Amiri Ar',Georgia,serif;}
+html[lang=am]{--ui:'Noto Sans Ethiopic','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Ethiopic','Serif Xt','Salla','Amiri Ar',serif}
+html:is([lang=hi],[lang=ne]){--ui:'Anek Devanagari','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Devanagari Hindi','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=bn]{--ui:'Anek Bangla','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Bangla','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ta]{--ui:'Anek Tamil','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Tamil','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=te]{--ui:'Anek Telugu','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Tiro Telugu','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ml]{--ui:'Anek Malayalam','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Malayalam','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=th]{--ui:'Anuphan','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Thai','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=ka]{--ui:'Noto Sans Georgian','Onest','Inter','Salla','Amiri Ar',system-ui,sans-serif;--rd:'Noto Serif Georgian','Serif Xt','Salla','Amiri Ar',serif}
+html[lang=vi]{--ui:'Onest Vi','Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Source Serif 4 Vi','Source Serif 4','Salla','Amiri Ar',Georgia,serif}
+html[lang=yo]{--ui:'Onest Vi','Onest','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Source Serif 4 Vi','Source Serif 4','Noto Serif','Salla','Amiri Ar',Georgia,serif}
+html:is([lang=ha],[lang=ak]){--ui:'Onest','Onest Vi','Inter','Zain Ar','Salla','Amiri Ar',system-ui,-apple-system,'Segoe UI',sans-serif;--rd:'Noto Serif','Source Serif 4','Salla','Amiri Ar',Georgia,serif}
+html[lang=bn] body{word-spacing:.070em}
+html[lang=zh]{--ui:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','WenQuanYi Zen Hei','Onest','Inter',system-ui,sans-serif;--rd:'Songti SC','Noto Serif CJK SC','Noto Serif SC','Source Han Serif SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ja]{--ui:'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Source Han Sans JP','Meiryo','Yu Gothic','Onest','Inter',system-ui,sans-serif;--rd:'Hiragino Mincho ProN','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP','Yu Mincho','Hiragino Sans','Meiryo','Noto Sans CJK JP','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ko]{--ui:'Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Source Han Sans KR','Malgun Gothic','Onest','Inter',system-ui,sans-serif;--rd:'Noto Serif KR','Noto Serif CJK KR','Source Han Serif KR','Nanum Myeongjo','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Source Serif 4','Salla','Amiri Ar',serif}
+html[lang=ko] body{word-break:keep-all;overflow-wrap:break-word}
+html:is([lang=zh],[lang=ja]) :is(h1,h2,h3,.rt,.rs,.tag,.btn,.auH,.kick,.go,.chip){word-break:keep-all;overflow-wrap:break-word;letter-spacing:0}
+html[lang=ja] :is(h1,h2,h3,.rt,.rs,.tag,.btn,.auH,.kick,.go,.chip){font-feature-settings:"palt"}
+html[lang=ja] body{line-break:strict}
+body{font-size:17px;line-height:1.620}
+html:is([lang=pt],[lang=nl]){--h:6.700vw}html:is([lang=es],[lang=bg],[lang=mk],[lang=ta]){--h:6.200vw}html[lang=vi]{--h:6vw}html[lang=el]{--h:5.600vw}
+h1{font:800 clamp(1.120rem,var(--h,7.100vw),2.700rem)/1.160 var(--ui);letter-spacing:-.022em;padding-block:.260em .100em;margin-block-start:-.100em}
+.lead{margin-block-start:3px;font-size:1rem;line-height:1.450}
+.sum{gap:11px}.sum b{font-size:clamp(1.320rem,6vw,2.500rem)}
+.sum span{font-size:.820rem}.sum i{font-size:.760rem;text-wrap:balance}
+html:is([lang=zh],[lang=ja]) :is(.lead,.sum span){word-break:keep-all;overflow-wrap:anywhere}
+html:is([lang=el],[lang=ta],[lang=ml]) .way b{font-size:1.090rem}
+html:is([lang=de],[lang=ru],[lang=el],[lang=bg],[lang=mk],[lang=hu],[lang=cs],[lang=ta],[lang=ml],[lang=tl],[lang=ka]) #play{padding-inline:16px;gap:8px;font-size:.930rem}
+.go{font-size:1rem;padding-block:8px}
+.b{font-size:.940rem;padding-block:7px}
+h2{letter-spacing:-.012em;line-height:1.240}
+.pb{font-size:1.080em;line-height:1}
+.cite{font-weight:600;font-size:.820rem}
+.cite .own{flex:1 1 14rem;min-width:0}
+.q .ar{padding:0 0 12px;font-size:1.560rem;line-height:2.200}
+.tn{padding-block-start:14px;border-block-start:1px solid rgba(240,197,106,.240);font:400 1.090rem/1.640 var(--rd);color:#f2eee2}
+.tn,.ht,.body{overflow-wrap:break-word}
+.tn p+p{margin-block-start:.450em}
+.ast{font-size:.700em;opacity:.550;vertical-align:.300em}
+.fn{margin-block-start:13px;padding-block-start:11px;border-block-start:1px dashed rgba(174,182,222,.260);font:400 .860rem/1.600 var(--rd);color:#b9c1e6;overflow-wrap:anywhere}
+.ht{font:400 1.090rem/1.680 var(--rd)}
+.more summary{font-size:.960rem}
+.body{font:400 1rem/1.680 var(--rd)}
+.body .cite{font:600 .820rem/1.500 var(--ui)}
+.hrs>p{font-size:1.020rem;line-height:1.620}
+.fd input{font-size:1rem;padding-block-end:0}
+.so button{font-size:.900rem;padding-block:5px}
+.pl{padding-block:2px;font-size:.740rem}
+.tag{padding-block:4px;font-size:.840rem}
+.ck span{font-size:.820rem}
+.ck b{font-size:1.460rem}
+.lh h2{font-size:1.120rem}
+.gr a{font-size:1rem;padding-block:7px;line-height:1.350}
+.lg{font-weight:600;font-size:.880rem;padding-block-end:4px}
+footer{font-size:.900rem}
+@media(min-width:1040px){h1{font-size:clamp(2.500rem,3.700vw,3.500rem)}.lead{font-size:1.180rem}.sum b{font-size:clamp(2.200rem,3.300vw,3rem)}.sum span{font-size:1rem}.sum i{font-size:.900rem}}
